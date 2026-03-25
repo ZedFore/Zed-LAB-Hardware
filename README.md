@@ -1,5 +1,6 @@
 # Zed-LAB-Hardware
 A 6 Node Proxmox Cluster + NAS
+
 This repository documents the physical hardware behind my homelab infrastructure.
 
 The goal of this setup is to create a scalable, energy-efficient, and production-like environment for running virtual machines, containers, and distributed services. This lab serves as a platform for testing ideas, building systems, and gaining hands-on experience with real-world infrastructure.
